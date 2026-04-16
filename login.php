@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+<h2>Iniciar Sesión</h2>
+
+<form action="validar_login.php" method="POST">
+    <input type="text" name="usuario" placeholder="Usuario" required><br>
+    <input type="password" name="password" placeholder="Contraseña" required><br>
+    <button type="submit">Ingresar</button>
+</form>
+
+</body>
+</html>
